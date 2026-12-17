@@ -55,7 +55,7 @@
   "uses": [
     {"name": "時間", "en": "TIME", "icon": "clock", "ref": "../life-hacks/#time", "subs": []},
     {"name": "集中", "en": "FOCUS", "icon": "target", "ref": "../life-hacks/#focus", "subs": []},
-    {"name": "学び", "en": "LEARNING", "icon": "book", "ref": "../life-hacks/#learn", "subs": [{"name": "学びの場に行く", "slugs": ["book-club", "adult-class", "todai"]}, {"name": "展示を見る", "slugs": ["night-museum"]}]},
+    {"name": "学び", "en": "LEARNING", "icon": "book", "ref": "../life-hacks/#learn", "subs": [{"name": "学びの場に行く", "slugs": ["book-club", "todai", "adult-class"]}, {"name": "展示を見る", "slugs": ["night-museum"]}]},
     {"name": "発想", "en": "IDEAS", "icon": "bulb", "ref": "../life-hacks/#ideas", "subs": []},
     {"name": "住む", "en": "HOME", "icon": "home", "ref": "../life-hacks/#home", "subs": [{"name": "住まいを見る", "slugs": ["tower-mansion"]}]},
     {"name": "着る", "en": "CLOTHES", "icon": "shirt", "ref": "../life-hacks/#clothes", "subs": []},
@@ -67,7 +67,7 @@
     {"name": "旅と持ち物", "en": "TRAVEL", "icon": "bag", "ref": "../life-hacks/#travel", "subs": [{"name": "出かける", "slugs": ["night-cruise", "tombolo"]}]},
     {"name": "気持ち", "en": "MOOD", "icon": "heart", "ref": "../life-hacks/#mood", "subs": [{"name": "お笑い・演芸", "slugs": ["rakugo", "manzai"]}, {"name": "音楽", "slugs": ["misia-live"]}, {"name": "演劇", "slugs": ["immersive-theater"]}, {"name": "心をしずめる", "slugs": ["shakyo"]}]},
     {"name": "頭の中", "en": "MIND", "icon": "brain", "ref": "../life-hacks/#mind", "subs": [{"name": "書いて外に出す", "slugs": ["m-note"]}]},
-    {"name": "人づきあい", "en": "PEOPLE", "icon": "people", "ref": "../life-hacks/#people", "subs": [{"name": "遊ぶ", "slugs": ["mahjong", "board-game", "escape-game", "murder-mystery"]}, {"name": "祝う", "slugs": ["champagne-tower", "party-80th"]}, {"name": "場をつくる", "slugs": ["host-event"]}, {"name": "人と話す", "slugs": ["spanish-talk", "swedish-talk", "life-talk", "actor-friend"]}]},
+    {"name": "人づきあい", "en": "PEOPLE", "icon": "people", "ref": "../life-hacks/#people", "subs": [{"name": "遊ぶ", "slugs": ["mahjong", "escape-game", "board-game", "murder-mystery"]}, {"name": "祝う", "slugs": ["champagne-tower", "party-80th"]}, {"name": "場をつくる", "slugs": ["host-event"]}, {"name": "人と話す", "slugs": ["spanish-talk", "swedish-talk", "life-talk", "actor-friend"]}]},
     {"name": "備え", "en": "READY", "icon": "shield", "ref": "../life-hacks/#ready", "subs": []}
   ],
   "out": [],
