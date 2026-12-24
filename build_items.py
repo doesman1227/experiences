@@ -56,7 +56,9 @@ OTHER_KEYS = ["slug", "title", "year", "note", "memo", "use", "sub", "state", "u
 DATA_KEYS = ["rows", "picks", "wants", "others", "uses", "out", "left"]
 
 ASSETS = ["style.css", "app.js"]
-PAGES = ["index.html", "picks.html", "want.html"]
+# food.html は「食べる」の領域だけを抜き出した一枚（2026-12 に足した）。
+# 中身は rows と wants から app.js が拾うので、data.json に別の欄は持たない。
+PAGES = ["index.html", "picks.html", "want.html", "food.html"]
 SLUG = re.compile(r"^[a-z0-9-]+$")
 YEAR = re.compile(r"^[12][0-9]{3}$")
 # app.js が領域の外のものと「いま」の節に使うアイコン。どのページにも要る。

@@ -160,6 +160,31 @@ function render(data) {
     }
   }
 
+  // 一つの領域だけを抜き出す一枚（food.html の「食べたモノ・食べたいモノ」）。
+  // data-use-list に領域名、data-lane に items（やったこと）か wants（やりたいこと）。
+  // 細目ごとに節を分ける。この描き込み先を持たないページでは何もしない。
+  document.querySelectorAll("[data-use-list]").forEach(box => {
+    const u = uses.find(x => x.name === box.dataset.useList) || {name: box.dataset.useList, subs: []};
+    const src = box.dataset.lane === "wants" ? wants : items;
+    const got = src.filter(it => it.use === u.name)
+      .sort((a, b) => (b.year || "0").localeCompare(a.year || "0") || byTitle(a, b));
+    const subs = [...(u.subs || [])];
+    got.forEach(it => { if (it.sub && !subs.includes(it.sub)) subs.push(it.sub); });
+    const groups = subs.map(s => [s, got.filter(it => it.sub === s)]);
+    const rest = got.filter(it => !it.sub);
+    if (rest.length) groups.push(["そのほか", rest]);
+    box.innerHTML = got.length ? groups.map(([name, l]) => l.length ? `<div class="cg">
+      <div class="cgh">
+        <span class="badge">${icon(u.icon)}</span>
+        <h3>${esc(name)}</h3>
+        <span class="n">${l.length}件</span>
+      </div>
+      <div class="picks">${l.map(it => card(it, u.icon, "./")).join("")}</div>
+    </div>` : "").join("") : `<p class="empty">まだありません。</p>`;
+    const n = box.closest("section")?.querySelector("[data-use-count]");
+    if (n) n.textContent = got.length ? got.length + "件" : "";
+  });
+
   document.querySelectorAll("[data-count]").forEach(el => {
     const k = el.dataset.count;
     const n = k === "picks" ? picks.length
@@ -182,6 +207,6 @@ openCaution();
 // 一度来た人のブラウザには古い items.json が残っている。ページだけ新しくなると
 // 形が噛み合わず全部が読み込み失敗になるので、毎回サーバーに確かめさせる。
 fetch("items.json", {cache: "no-cache"}).then(r => r.json()).then(render).catch(() => {
-  document.querySelectorAll("[data-picks],[data-wants],[data-uses],[data-years]").forEach(
+  document.querySelectorAll("[data-picks],[data-wants],[data-uses],[data-years],[data-use-list]").forEach(
     el => el.innerHTML = `<p class="empty">データを読み込めませんでした。</p>`);
 });
