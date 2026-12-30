@@ -29,12 +29,15 @@
     {"slug": "party-80th", "title": "80周年パーティに参加した"},
     {"slug": "shakyo", "title": "写経をしてみた"},
     {"slug": "badger", "title": "アナグマを食べた"},
+    {"slug": "botan-nabe", "title": "牡丹鍋を食べた"},
+    {"slug": "kujira-no-ibukuro", "title": "鯨の胃袋 西新橋本店に行った", "note": "西新橋の鯨料理の居酒屋", "url": "https://maps.app.goo.gl/dRMU7Gkfh8pda5St7"},
     {"slug": "hideout-bar", "title": "隠れ家的なBARに行った"},
     {"slug": "host-event", "title": "イベントを開催した"},
     {"slug": "actor-friend", "title": "役者と知り合いになった"}
   ],
   "picks": {
-    "sauna": "背筋が伸びて、頭が少し真っ白になる感じ。体が「もう緊張を解いていい」と感じる時間。"
+    "sauna": "背筋が伸びて、頭が少し真っ白になる感じ。体が「もう緊張を解いていい」と感じる時間。",
+    "kujira-no-ibukuro": ""
   },
   "wants": [
     {"slug": "closet-cleanup", "title": "クローゼットと靴箱を片付ける", "note": "2026.10 中旬〜", "memo": "部屋を片付ける、最初の一か所。服と靴を全部出して、「残す・手放す・迷う」に分ける。気持ちが上がらないものは、手放す候補に。", "use": "住む", "sub": "片付け", "state": "いま"},
@@ -59,7 +62,7 @@
     {"name": "発想", "en": "IDEAS", "icon": "bulb", "ref": "../life-hacks/#ideas", "subs": []},
     {"name": "住む", "en": "HOME", "icon": "home", "ref": "../life-hacks/#home", "subs": [{"name": "住まいを見る", "slugs": ["tower-mansion"]}]},
     {"name": "着る", "en": "CLOTHES", "icon": "shirt", "ref": "../life-hacks/#clothes", "subs": []},
-    {"name": "食べる", "en": "FOOD", "icon": "meal", "ref": "../life-hacks/#food", "subs": [{"name": "外食", "slugs": ["garlic", "wolfgang", "badger"]}, {"name": "飲みに行く", "slugs": ["hideout-bar"]}]},
+    {"name": "食べる", "en": "FOOD", "icon": "meal", "ref": "../life-hacks/#food", "subs": [{"name": "外食", "slugs": ["garlic", "wolfgang", "badger", "botan-nabe", "kujira-no-ibukuro"]}, {"name": "飲みに行く", "slugs": ["hideout-bar"]}]},
     {"name": "体", "en": "BODY", "icon": "pulse", "ref": "../life-hacks/#health", "subs": [{"name": "走る", "slugs": ["slow-run"]}, {"name": "ととのえる", "slugs": ["sauna"]}, {"name": "登る", "slugs": ["fuji"]}, {"name": "歩く", "slugs": ["walk-21k"]}]},
     {"name": "眠り", "en": "SLEEP", "icon": "bed", "ref": "../life-hacks/#sleep", "subs": []},
     {"name": "おかね", "en": "MONEY", "icon": "card", "ref": "../life-hacks/#money", "subs": []},

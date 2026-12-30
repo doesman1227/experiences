@@ -186,6 +186,21 @@
       "sub": "外食"
     },
     {
+      "slug": "botan-nabe",
+      "title": "牡丹鍋を食べた",
+      "use": "食べる",
+      "sub": "外食"
+    },
+    {
+      "slug": "kujira-no-ibukuro",
+      "title": "鯨の胃袋 西新橋本店に行った",
+      "note": "西新橋の鯨料理の居酒屋",
+      "url": "https://maps.app.goo.gl/dRMU7Gkfh8pda5St7",
+      "again": true,
+      "use": "食べる",
+      "sub": "外食"
+    },
+    {
       "slug": "hideout-bar",
       "title": "隠れ家的なBARに行った",
       "use": "食べる",
@@ -373,7 +388,7 @@
         "外食",
         "飲みに行く"
       ],
-      "n": 4
+      "n": 6
     },
     {
       "name": "体",
