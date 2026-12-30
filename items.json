@@ -192,15 +192,6 @@
       "sub": "外食"
     },
     {
-      "slug": "kujira-no-ibukuro",
-      "title": "鯨の胃袋 西新橋本店に行った",
-      "note": "西新橋の鯨料理の居酒屋",
-      "url": "https://maps.app.goo.gl/dRMU7Gkfh8pda5St7",
-      "again": true,
-      "use": "食べる",
-      "sub": "外食"
-    },
-    {
       "slug": "hideout-bar",
       "title": "隠れ家的なBARに行った",
       "use": "食べる",
@@ -260,6 +251,14 @@
       "use": "食べる",
       "sub": "外食",
       "source": "../food/"
+    },
+    {
+      "slug": "kujira-no-ibukuro",
+      "title": "鯨の胃袋 西新橋本店に行く",
+      "note": "西新橋の鯨料理の居酒屋",
+      "use": "食べる",
+      "sub": "外食",
+      "url": "https://maps.app.goo.gl/dRMU7Gkfh8pda5St7"
     },
     {
       "slug": "meet-people",
@@ -388,7 +387,7 @@
         "外食",
         "飲みに行く"
       ],
-      "n": 6
+      "n": 5
     },
     {
       "name": "体",
